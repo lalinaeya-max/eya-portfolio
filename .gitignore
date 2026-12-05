@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3-journal
+.DS_Store
+staticfiles/
+.vercel
+.env*
