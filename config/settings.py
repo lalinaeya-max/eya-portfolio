@@ -25,6 +25,7 @@ DEBUG = os.environ.get(
 ALLOWED_HOSTS = [
     ".vercel.app",
     "lalina-portfolio.vercel.app",
+    "eya34.pythonanywhere.com",
     "localhost",
     "127.0.0.1",
 ]
@@ -32,6 +33,7 @@ ALLOWED_HOSTS = [
 CSRF_TRUSTED_ORIGINS = [
     "https://*.vercel.app",
     "https://lalina-portfolio.vercel.app",
+    "https://eya34.pythonanywhere.com",
     "http://127.0.0.1:8000",
     "http://localhost:8000",
 ]
